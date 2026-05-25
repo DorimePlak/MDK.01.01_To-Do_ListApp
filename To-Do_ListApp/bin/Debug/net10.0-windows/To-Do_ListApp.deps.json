@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "To-Do_ListApp/1.0.0": {
+        "runtime": {
+          "To-Do_ListApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "To-Do_ListApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
